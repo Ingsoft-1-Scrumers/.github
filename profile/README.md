@@ -2,6 +2,8 @@
 
 Equipo de la materia **Ingeniería de Software** (tercer año) de FaMAF, Universidad Nacional de Córdoba, trabajando con metodología Scrum.
 
+![Partida de La Cosa](Partida.png)
+
 ## Integrantes
 
 - Chesta, Lucas
